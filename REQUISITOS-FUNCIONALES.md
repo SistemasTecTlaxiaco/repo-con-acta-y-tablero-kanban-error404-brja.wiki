@@ -6,7 +6,7 @@ El sistema permitirá a los usuarios registrar nuevos préstamos en LOGINTECH, g
 
 ---
 
-## RF-02 Modificación de Proyecto
+## RF-02 Modificación de Prestamos
 **Descripción General:**  
 Los usuarios podrán modificar los detalles de un proyecto de préstamo existente. Solo usuarios autenticados y con permisos adecuados podrán realizar cambios, asegurando la validez de los nuevos datos antes de actualizar la información.  
 
